@@ -2,6 +2,8 @@
 
 **Train the meta-agent to choose the right self-improvement lever — harness, weights, or both.**
 
+> 🏆 **1st place** at the SIA Emergency Hackathon hosted by AGI House and Nebius.
+
 A self-improving agent (SIA) gets better by choosing the right update more often. SIA-Lever turns that
 choice into a **learned, trace-trained policy** instead of a frozen heuristic.
 
