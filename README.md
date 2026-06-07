@@ -4,6 +4,14 @@
 
 Hackathon research project. Phenomenon-first.
 
+## Demo
+
+https://github.com/mdkrasnow/sia-lever/raw/main/media/sia_lever_demo.mp4
+
+<video src="https://github.com/mdkrasnow/sia-lever/raw/main/media/sia_lever_demo.mp4" controls width="100%"></video>
+
+(local file: [`media/sia_lever_demo.mp4`](media/sia_lever_demo.mp4))
+
 ---
 
 ## GPT-OSS-120B / H200 Pivot
